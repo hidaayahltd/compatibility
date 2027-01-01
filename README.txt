@@ -1,5 +1,2 @@
-MITHAQ v0.3.1 Alpha
-Open index.html in a browser. All assets and logic are embedded; no build or internet required. Answers are stored in browser localStorage where available. No data is submitted to a server. Restart clears the assessment. Print / save PDF uses the browser print dialog.
-Cloudflare Pages: upload index.html as a static site (Direct Upload) or commit to a repository and deploy without a build command. Set custom domain compatibility.hidaayah.co.uk in Pages when ready. Do not publish as a validated assessment. Question wording is condensed from the drafts and requires final review. Engine is provisional and rule-based; no AI, database, authentication or couple UI is included. engine.mjs and questions.js are reference source files; index.html embeds both.
-
-Report update: descriptive narratives, importance counts, role expectations, seven prioritised prompts and optional appendix. Same local storage key as v0.3 when hosted at the same origin. Open appendix before printing if desired. No server collection.
+Mithaq v0.3.2 Alpha
+Deploy index.html at the root of your existing GitHub Pages repository for Cloudflare Pages. No build required. Existing local answers are preserved. Browser print: disable Headers and footers in print settings. No server storage. Provisional rules, not validated.
